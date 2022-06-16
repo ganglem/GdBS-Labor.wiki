@@ -3,6 +3,7 @@
 ## Eine minimale Einführung in das Arbeiten mit der Kommandozeile unter Linux
 
 ### Gedacht für absolute Neulinge zum Überleben der Kommandozeile
+
 Zum Umgang mit der Kommandozeile von Linux existieren im Internet zahllose Tutorials, wie z.B. ein (englisches) unter http://linuxcommand.org/lc3_learning_the_shell.php. Da ich aber kein Tutorial finden konnte, das ich Empfehlen würde, existiert diese kurze Einleitung. Einerseits wird hier versucht die "denkweise" zu vermitteln, die Kommandozeilen eigen ist, andererseits ist das Ziel schnell bis zu den Kommandos zu kommen, die man zum Überleben anfangs benötigt.
 
 ### Das Grundprinzip
